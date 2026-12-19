@@ -2,15 +2,15 @@
 
 # SkyTrax Analytics
 
-### Global Aviation Intelligence Platform
+**Global Aviation Intelligence Platform**
 
-[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![React 18](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-pgvector-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![CI](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?logo=githubactions&logoColor=white)](.github/workflows/ci.yml)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-0F172A?style=flat-square)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-0D9488?style=flat-square)](https://fastapi.tiangolo.com/)
+[![React 18](https://img.shields.io/badge/React-18-1E293B?style=flat-square)](https://react.dev/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-pgvector-334155?style=flat-square)](https://www.postgresql.org/)
+[![Docker](https://img.shields.io/badge/Docker-Compose-1E293B?style=flat-square)](https://docs.docker.com/compose/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0F172A?style=flat-square)](LICENSE)
+[![CI](https://img.shields.io/badge/CI-GitHub_Actions-0D9488?style=flat-square)](.github/workflows/ci.yml)
 
 **Plataforma de Inteligência Analítica para o setor de aviação** — baseada em dados operacionais, reputacionais e experiência do passageiro.
 
@@ -268,11 +268,11 @@ pip-audit -r requirements.txt
 
 | Initiative | Status |
 |------------|--------|
-| **Geospatial Intelligence** | 🚧 Map workspace live; interactive graph planned |
-| **Predictive Reputation** | 🚧 Forecasting module live; model expansion planned |
-| **LLM Insights** | 📋 Executive copilot and RAG enhancements |
-| **Multi-language Analytics** | 📋 Extended i18n and corpus language detection |
-| **Advanced Hub Analytics** | 🚧 Rankings, risk, concentration live; graph view planned |
+| **Geospatial Intelligence** | **In progress** Map workspace live; interactive graph planned |
+| **Predictive Reputation** | **In progress** Forecasting module live; model expansion planned |
+| **LLM Insights** | **Planned** Executive copilot and RAG enhancements |
+| **Multi-language Analytics** | **Planned** Extended i18n and corpus language detection |
+| **Advanced Hub Analytics** | **In progress** Rankings, risk, concentration live; graph view planned |
 
 Version history: [docs/roadmap/roadmap.md](docs/roadmap/roadmap.md)
 
